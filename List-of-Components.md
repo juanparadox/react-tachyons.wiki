@@ -1,110 +1,21 @@
 ### On a mission to bring make better use of Tachyons with React, starting with [Tachyons Components](http://tachyons.io/components/)
 
-## Article Lists
+## Text
 
-* Title Preview Author Media Flipped 
-* Title Preview Author Media
+* Large Paragraph 
+* Narrow Paragraph 
+* Paragraph 
+* Small Narrow Paragraph 
+* Small Paragraph 
+* Title Subtitle Centered 
+* Wide Paragraph
 
-## Articles
+## Links
 
-* Feature 
-* Full Bleed Background 
-* Headline Title Text 
-* Large Title Text 
-* Left Title Top Border 
-* Left Title 
-* Photo Essay 
-* Single Column Large Title 
-* Title Highlight Header Cover 
-* Title Text Image 
-* Title Text
-
-## Avatars
-
-* Circle Border 
-* Circle 
-* Double Ring 
-* Rounded Large 
-* Rounded Medium 
-* Rounded Small 
-* Square
-
-## Banners
-
-* Basic 
-* Info 
-* Single Cta
-
-## Buttons
-
-* Basic Previous Next 
-* Basic Rounded Extra Small 
-* Basic Rounded Small 
-* Basic Rounded 
-* Basic 
-* Centered Icons 
-* Pill Grow 
-* Pill
-
-## Cards
-
-* Album Centered 
-* Album Left 
-* Basic Text Card 
-* News Card 
-* Product Card 
-* Profile Card Title Subtitle 
-* Profile Card 
-* Suggested Profile 
-* Text Card
-
-## Collections
-
-* Albums 
-* Movies 
-* Posters Dim 
-* Posters 
-* Square Title Subtitle 
-* Vinyl
-
-## Definition Lists
-
-* Inline 
-* Simple
-
-## Error Pages
-
-* 404
-
-
-## Footers
-
-* Centered Icons Hover Glow 
-* Inline Text 
-* Simple Large Type 
-* Small Print 
-* Social Circles 
-* Social Simple Text 
-* Social Simple 
-* Social Text 
-* Social 
-* Studios
-
-## Forms
-
-* Checkbox List 
-* Input Text Label 
-* Newsletter Subscription 
-* Password 
-* Sign In 
-* Sign Up 
-* Textarea Label
-
-## Headers
-
-* Circle Avatar Title Subtitle 
-* Rounded Avatar Title Subtitle 
-* Startup Hero
+* Animate Background Color 
+* Animate Color 
+* Dim No Underline 
+* Underline On Hover
 
 ## Layout
 
@@ -150,12 +61,26 @@
 * Two Column Collapse One 
 * Two Column
 
-## Links
+## Buttons
 
-* Animate Background Color 
-* Animate Color 
-* Dim No Underline 
-* Underline On Hover
+* Basic Previous Next 
+* Basic Rounded Extra Small 
+* Basic Rounded Small 
+* Basic Rounded 
+* Basic 
+* Centered Icons 
+* Pill Grow 
+* Pill
+
+## Forms
+
+* Checkbox List 
+* Input Text Label 
+* Newsletter Subscription 
+* Password 
+* Sign In 
+* Sign Up 
+* Textarea Label
 
 ## Lists
 
@@ -176,9 +101,25 @@
 * Slab Stat 
 * Title Text
 
-## Marketing
+## Definition Lists
 
-* Iphone App
+* Inline 
+* Simple
+
+## Quotes
+
+* Left Border 
+* Pull Quote
+
+## Tables
+
+* Basic 
+* Striped Dark
+
+## Article Lists
+
+* Title Preview Author Media Flipped 
+* Title Preview Author Media
 
 ## Nav
 
@@ -191,29 +132,87 @@
 * Minimal Sign Up 
 * Title Link List
 
+## Headers
+
+* Circle Avatar Title Subtitle 
+* Rounded Avatar Title Subtitle 
+* Startup Hero
+
+## Footers
+
+* Centered Icons Hover Glow 
+* Inline Text 
+* Simple Large Type 
+* Small Print 
+* Social Circles 
+* Social Simple Text 
+* Social Simple 
+* Social Text 
+* Social 
+* Studios
+
+## Articles
+
+* Feature 
+* Full Bleed Background 
+* Headline Title Text 
+* Large Title Text 
+* Left Title Top Border 
+* Left Title 
+* Photo Essay 
+* Single Column Large Title 
+* Title Highlight Header Cover 
+* Title Text Image 
+* Title Text
+
+## Avatars
+
+* Circle Border 
+* Circle 
+* Double Ring 
+* Rounded Large 
+* Rounded Medium 
+* Rounded Small 
+* Square
+
+## Banners
+
+* Basic 
+* Info 
+* Single Cta
+
+## Cards
+
+* Album Centered 
+* Album Left 
+* Basic Text Card 
+* News Card 
+* Product Card 
+* Profile Card Title Subtitle 
+* Profile Card 
+* Suggested Profile 
+* Text Card
+
+## Collections
+
+* Albums 
+* Movies 
+* Posters Dim 
+* Posters 
+* Square Title Subtitle 
+* Vinyl
+
+## Error Pages
+
+* 404
+
+## Marketing
+
+* Iphone App
+
 ## Pages
 
 * 4x4 Mixed Grid 
 * Double 
 * Portfolio Project 
 * Swiss Cover Five Columns
-
-## Quotes
-
-* Left Border 
-* Pull Quote
-
-## Tables
-
-* Basic 
-* Striped Dark
-
-## Text
-
-* Large Paragraph 
-* Narrow Paragraph 
-* Paragraph 
-* Small Narrow Paragraph 
-* Small Paragraph 
-* Title Subtitle Centered 
-* Wide Paragraph
