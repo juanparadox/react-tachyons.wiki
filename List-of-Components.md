@@ -1,4 +1,4 @@
-### On a mission to bring make better use of Tachyons with React, starting with [Tachyons Components](http://tachyons.io/components/)
+### On a mission to make better use of Tachyons with React, starting with [Tachyons Components](http://tachyons.io/components/)
 
 ## Text
 
